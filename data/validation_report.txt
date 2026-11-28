@@ -1,0 +1,62 @@
+Invoice data validation report
+===============================
+Total rows read:   1796
+Rows passed:       1741
+Rows rejected:     55
+
+Rejected rows:
+  - Line 68 (invoice_id=INV-00496): row: Value error, paid_date is before invoice_date
+  - Line 85 (invoice_id=INV-00968): row: Value error, paid_date is before invoice_date
+  - Line 107 (invoice_id=INV-01142): row: Value error, due_date is before invoice_date
+  - Line 114 (invoice_id=INV-00721): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 139 (invoice_id=INV-00075): row: Value error, due_date is before invoice_date
+  - Line 167 (invoice_id=INV-00622): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 229 (invoice_id=INV-01745): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 234 (invoice_id=INV-01249): row: Value error, due_date is before invoice_date
+  - Line 285 (invoice_id=INV-00507): amount: Input should be greater than 0
+  - Line 360 (invoice_id=INV-00812): amount: Input should be greater than 0
+  - Line 421 (invoice_id=INV-00635): customer_name: String should have at least 1 character
+  - Line 426 (invoice_id=INV-01484): customer_name: String should have at least 1 character
+  - Line 431 (invoice_id=INV-00092): amount: Input should be greater than 0
+  - Line 490 (invoice_id=INV-00520): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 554 (invoice_id=INV-01270): amount: Input should be greater than 0
+  - Line 609 (invoice_id=INV-00023): customer_name: String should have at least 1 character
+  - Line 683 (invoice_id=INV-00999): row: Value error, paid_date is before invoice_date
+  - Line 687 (invoice_id=INV-01767): row: Value error, paid_date is before invoice_date
+  - Line 689 (invoice_id=INV-00832): customer_name: String should have at least 1 character
+  - Line 747 (invoice_id=INV-01000): amount: Input should be greater than 0
+  - Line 750 (invoice_id=INV-00360): amount: Input should be greater than 0
+  - Line 752 (invoice_id=INV-00030): amount: Input should be greater than 0
+  - Line 786 (invoice_id=INV-01003): amount: Input should be greater than 0
+  - Line 874 (invoice_id=INV-01408): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 955 (invoice_id=INV-00035): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 981 (invoice_id=INV-00299): row: Value error, paid_date is before invoice_date
+  - Line 1056 (invoice_id=INV-00334): customer_name: String should have at least 1 character
+  - Line 1089 (invoice_id=INV-01200): row: Value error, paid_date is before invoice_date
+  - Line 1107 (invoice_id=INV-01523): customer_name: String should have at least 1 character
+  - Line 1112 (invoice_id=INV-01420): row: Value error, paid_date is before invoice_date
+  - Line 1146 (invoice_id=INV-01778): row: Value error, paid_date is before invoice_date
+  - Line 1150 (invoice_id=INV-00045): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 1180 (invoice_id=INV-01425): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 1190 (invoice_id=INV-00553): amount: Input should be greater than 0
+  - Line 1256 (invoice_id=INV-01100): row: Value error, paid_date is before invoice_date
+  - Line 1269 (invoice_id=INV-00306): row: Value error, due_date is before invoice_date
+  - Line 1272 (invoice_id=INV-00863): customer_name: String should have at least 1 character
+  - Line 1329 (invoice_id=INV-00305): row: Value error, due_date is before invoice_date
+  - Line 1331 (invoice_id=INV-01530): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 1383 (invoice_id=INV-00690): row: Value error, paid_date is before invoice_date
+  - Line 1404 (invoice_id=INV-00562): amount: Input should be greater than 0
+  - Line 1416 (invoice_id=INV-01219): row: Value error, due_date is before invoice_date
+  - Line 1431 (invoice_id=INV-01033): amount: Input should be greater than 0
+  - Line 1441 (invoice_id=INV-01443): row: Value error, due_date is before invoice_date
+  - Line 1445 (invoice_id=INV-01444): amount: Input should be greater than 0
+  - Line 1454 (invoice_id=INV-01222): row: Value error, due_date is before invoice_date
+  - Line 1508 (invoice_id=INV-00699): row: Value error, paid_date is before invoice_date
+  - Line 1512 (invoice_id=INV-01697): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 1542 (invoice_id=INV-00389): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 1543 (invoice_id=INV-01110): row: Value error, paid_date is before invoice_date
+  - Line 1586 (invoice_id=INV-00316): row: Value error, due_date is before invoice_date
+  - Line 1615 (invoice_id=INV-00577): customer_name: String should have at least 1 character
+  - Line 1629 (invoice_id=INV-00584): invoice_date: Input should be a valid date or datetime, invalid character in year
+  - Line 1786 (invoice_id=INV-01236): row: Value error, paid_date is before invoice_date
+  - Line 1797 (invoice_id=INV-01137): duplicate invoice ID, dropped

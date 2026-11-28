@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# NOTE: data/ (synthetic CSVs + validation report) and output/ (Excel workbooks)
+# are deliberately NOT ignored, so the repo shows the demo's inputs and results.
+# Excel lock files created while a workbook is open are ignored:
+~$*.xlsx
